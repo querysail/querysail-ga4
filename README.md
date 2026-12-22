@@ -1,5 +1,7 @@
 # QuerySail: Google Analytics MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-querysail-querysail-ga4-ced5b7dd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-querysail-querysail-ga4-ced5b7dd)
+
 <img src="assets/logo.png" alt="QuerySail logo" width="96" align="right">
 
 QuerySail is a hosted [MCP](https://modelcontextprotocol.io) server for Google Analytics 4. Connect it to ChatGPT, Claude, Codex, Cursor or VS Code, sign in, connect your Google account once, and ask about your traffic, engagement and conversions in plain language. There is nothing to install, no Google Cloud project and no API key to paste.
